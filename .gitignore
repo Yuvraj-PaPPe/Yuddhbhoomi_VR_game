@@ -108,8 +108,6 @@ InitTestScene*.unity*
 # ====================================================================
 # CUSTOM IGNORES: Common Large File Types (Likely to exceed 100MB)
 # ====================================================================
-*.mp4
-*.mp4.meta
 *.psd
 *.psd.meta
 *.exr
